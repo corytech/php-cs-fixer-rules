@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/corytech/php-cs-fixer-rules/compare/v1.0.0...v1.0.1) (2026-06-03)
+
+
+### 🧰 Maintenance
+
+* **CPD-7985:** Migrate GitHub Actions to Node 24 runtime ([cf99664](https://github.com/corytech/php-cs-fixer-rules/commit/cf996649fe342b9eb24a193abca765bb73c2ab47))
+* **CPD-7985:** Migrate GitHub Actions to Node 24 runtime ([b1ea874](https://github.com/corytech/php-cs-fixer-rules/commit/b1ea874a10880216de6e4051f7668053ba2ea3c4))
+
 ## 1.0.0 (2026-02-23)
 
 
