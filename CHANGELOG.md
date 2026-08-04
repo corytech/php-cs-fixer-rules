@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/corytech/php-cs-fixer-rules/compare/v1.0.1...v1.0.2) (2026-08-04)
+
+
+### 🧰 Maintenance
+
+* **CPD-8393:** Pin external actions with SHA ([7bf5f37](https://github.com/corytech/php-cs-fixer-rules/commit/7bf5f372aa2a1cd4c1703f328ec391cf30b7758e))
+* **CPD-8393:** Pin external actions with SHA ([af7d680](https://github.com/corytech/php-cs-fixer-rules/commit/af7d68011ded3165d58bee4f90f8c191bb3a0859))
+
 ## [1.0.1](https://github.com/corytech/php-cs-fixer-rules/compare/v1.0.0...v1.0.1) (2026-06-03)
 
 
